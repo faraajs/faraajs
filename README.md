@@ -3,23 +3,14 @@ Hi, I'm Eska, a communication student who builds Android apps, websites, and AI 
 **[Tell me what you need](https://faraaj.pages.dev/en/#kontak)** · [Portfolio](https://faraaj.pages.dev/en/) · [LinkedIn](https://www.linkedin.com/in/faraaj-haniif-apriansyah-8079482a1/)
 
 <p>
-<a href="https://github.com/faraajs/expense"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/expense-dark.webp">
-  <img src="assets/expense-light.webp" alt="Expense for Android" width="100%">
-</picture></a>
+<a href="https://github.com/faraajs/expense"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/expense-dark.webp"><img src="assets/expense-light.webp" alt="Expense for Android" width="100%"></picture></a>
 </p>
 
 **Expense:** my spending records were scattered across apps. This one reads supported Indonesian bank and wallet notifications and logs the spending on your phone. **[Get the APK](https://github.com/faraajs/expense/releases/latest)** · [Source](https://github.com/faraajs/expense)
 
 <p>
-<a href="https://github.com/faraajs/tidy"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tidy-dark.webp">
-  <img src="assets/tidy-light.webp" alt="Tidy for Android" width="49%">
-</picture></a>
-<a href="https://github.com/faraajs/brief"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/brief-dark.webp">
-  <img src="assets/brief-light.webp" alt="Brief for Android" width="49%">
-</picture></a>
+<a href="https://github.com/faraajs/tidy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tidy-dark.webp"><img src="assets/tidy-light.webp" alt="Tidy for Android" width="49%"></picture></a>
+<a href="https://github.com/faraajs/brief"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brief-dark.webp"><img src="assets/brief-light.webp" alt="Brief for Android" width="49%"></picture></a>
 </p>
 
 **Tidy:** screenshots pile up. It turns new screenshots and photos into AVIF or WebP and keeps your originals by default. **[Get the APK](https://github.com/faraajs/tidy/releases/latest)** · [Source](https://github.com/faraajs/tidy)
